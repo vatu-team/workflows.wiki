@@ -51,9 +51,9 @@ Example:
   Gravity Forms
 -->
 <!-- False Positive: Used as fallback provided for backwards compatibility. -->
-  <rule ref="PHPCompatibility.Variables.RemovedPredefinedGlobalVariables.http_raw_post_dataDeprecatedRemoved">
-    <exclude-pattern>/gravityforms/includes/webapi/webapi\.php</exclude-pattern>
-  </rule>
+<rule ref="PHPCompatibility.Variables.RemovedPredefinedGlobalVariables.http_raw_post_dataDeprecatedRemoved">
+  <exclude-pattern>/gravityforms/includes/webapi/webapi\.php</exclude-pattern>
+</rule>
 ```
 
 - The plugin is `Gravity Forms`.
