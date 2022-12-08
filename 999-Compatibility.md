@@ -1,13 +1,13 @@
 # PHP Compatibility
 
-## Installing the test
+## Usage
 
 Add the following workflow to your git repository at `./.github/workflows/php-compatibility.yml` and commit the files to the `main` branch.
 
-```
-# Vatu: PHP Compatibility
+```yml
+# Vatu:    PHP Compatibility
 # Version: 1.0.0
-# Author: Michael Bragg <mike@vatu.co.uk>
+# Author:  Michael Bragg <mike@vatu.co.uk>
 # yaml-language-server: $schema=https://json.schemastore.org/github-workflow.json
 
 name: "PHP Compatibility"
@@ -16,7 +16,7 @@ on:
   workflow_dispatch:
 
 concurrency:
-  group: ${{ github.workflow }}--${{ github.head_ref }}
+  group: ${{ github.workflow }}--${{ github.sha }}
   cancel-in-progress: true
 
 jobs:
@@ -24,10 +24,11 @@ jobs:
   php-compatibility:
 
     name: "PHP Compatibility"
-    uses: vatu-team/workflows/.github/workflows/php-compatibility.yml@main
+    uses: vatu-team/workflows/.github/workflows/php-compatibility.yml@1.0.0
     with:
       runs-on: 'self-hosted'
     secrets: inherit
+
 ```
 
 ## Running the test
