@@ -3,7 +3,7 @@
 ## Auto Merge
 
 This workflow is used to merge pull requests created by Dependabot.
-It requires all workflow tests to be successful. Tests can be included and remove by adjusting the 
+It requires all workflow tests to be successful. Tests can be included and remove by adjusting the `workflows:` array.
 
 ### Usage
 
