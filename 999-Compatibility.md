@@ -24,7 +24,7 @@ jobs:
   php-compatibility:
 
     name: "PHP Compatibility"
-    uses: vatu-team/workflows/.github/workflows/php-compatibility.yml@1.0.0
+    uses: vatu-team/workflows/.github/workflows/php-compatibility.yml@main
     with:
       runs-on: 'self-hosted'
     secrets: inherit
